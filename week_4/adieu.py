@@ -9,7 +9,7 @@ while True:
         # taking input in list
         name = input("Name : ")
         names.append(name)
-    # handle eof error and break
+    # handle value error and break
     except EOFError:
         print()
         break
